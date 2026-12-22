@@ -1,0 +1,11 @@
+# macOS and Python
+.DS_Store
+__pycache__/
+
+# Not our work: product photos of the original set, and downloaded models
+view.jpg
+Image.jpeg
+IMG_5519.jpeg
+compare.png
+honeycomb-standoff/3mm flashback standoff v5.stl
+honeycomb-standoff/support flashback pin v5.stl

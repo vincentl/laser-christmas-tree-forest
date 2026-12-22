@@ -1,0 +1,7 @@
+Cut list for 3 sets (each set: 1 large green, 2 medium red + blue, 2 small yellow + orange)
+  green:  3 x sheet_large_x2.svg  -> 3 large trees
+  red:    1 x sheet_medium_x3_ABA.svg + 1 x sheet_medium_x3_BAB.svg  -> 3 medium trees
+  blue:   1 x sheet_medium_x3_ABA.svg + 1 x sheet_medium_x3_BAB.svg  -> 3 medium trees
+  yellow: 2 x sheet_small_x4.svg  -> 4 small trees (1 spare tree)
+  orange: 2 x sheet_small_x4.svg  -> 4 small trees (1 spare tree)
+  total: 11 sheets
