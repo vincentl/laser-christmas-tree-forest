@@ -19,7 +19,6 @@ Unicorn SPiT and clear-coated before cutting.
 | `svg/test/` | Test board: magnet guide, laser settings squares, slot gauge, two trial trees |
 | `svg/slot_test.svg` | The slot gauge on its own |
 | `svg/outlines/` | Upright silhouettes for laying over photos |
-| `honeycomb-standoff/` | OpenSCAD edge clip, support pin and peg fit test for the laser bed (tried, then not needed) |
 
 ## Making the files
 
