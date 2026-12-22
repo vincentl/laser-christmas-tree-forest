@@ -49,7 +49,7 @@ drawn slot width already allows for kerf.
 2. **Clear coat:** Watco Clear Satin Lacquer spray, 2 very light coats. One can did about 11 boards, both faces.
 3. **Test board:** guide line, settings squares, slot gauge, then a trial tree to check the fit over a full-length slot.
 4. **Each board:**
-   1. Put blue painter's tape on the back.
+   1. Cover the back with clear transfer tape. It's a little less sticky than blue painter's tape, and a roll just over 300 mm wide covers a board in one strip.
    2. Lay the board flat on the steel bed, edges curling up, with the **face grain running side to side** on the trees.
    3. Run magenta alone with two magnets in safe corners, then add magnets outside the magenta lines.
    4. Turn magenta off and cut black. Check the parts are free before moving a magnet.
